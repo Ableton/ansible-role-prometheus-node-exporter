@@ -95,7 +95,7 @@ pluggy==1.7.0
     # via molecule
 pycparser==3.12
     # via cffi
-pygments==2.21.0
+pygments==2.21.1
     # via rich
 pytokens==0.4.1
     # via black
@@ -121,7 +121,7 @@ rich==15.0.0
     # via
     #   enrich
     #   molecule
-rpds-py==2026.9.1
+rpds-py==2026.12.2
     # via
     #   jsonschema
     #   referencing
